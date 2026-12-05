@@ -753,9 +753,9 @@ details:
   result: Pass
 - path: /sqli-01/BenchmarkTest00838
   vulnerable: false
-  reported: false
+  reported: true
   rule: 40018
-  result: Pass
+  result: FAIL
 - path: /sqli-01/BenchmarkTest00839
   vulnerable: true
   reported: true
@@ -893,9 +893,9 @@ details:
   result: Pass
 - path: /sqli-02/BenchmarkTest00938
   vulnerable: false
-  reported: true
+  reported: false
   rule: 40018
-  result: FAIL
+  result: Pass
 - path: /sqli-02/BenchmarkTest00939
   vulnerable: false
   reported: false
@@ -916,11 +916,21 @@ details:
   reported: true
   rule: 40018
   result: Pass
+- path: /sqli-02/BenchmarkTest00996
+  vulnerable: true
+  reported: true
+  rule: 40018
+  result: Pass
 - path: /sqli-02/BenchmarkTest00997
   vulnerable: true
   reported: false
   rule: 40018
   result: FAIL
+- path: /sqli-02/BenchmarkTest00997
+  vulnerable: true
+  reported: true
+  rule: 40018
+  result: Pass
 - path: /sqli-02/BenchmarkTest00997
   vulnerable: true
   reported: true
@@ -1133,9 +1143,9 @@ details:
   result: FAIL
 - path: /sqli-02/BenchmarkTest01094
   vulnerable: true
-  reported: false
+  reported: true
   rule: 40018
-  result: FAIL
+  result: Pass
 - path: /sqli-02/BenchmarkTest01095
   vulnerable: false
   reported: false
@@ -1788,9 +1798,9 @@ details:
   result: Pass
 - path: /sqli-04/BenchmarkTest01818
   vulnerable: false
-  reported: false
+  reported: true
   rule: 40018
-  result: Pass
+  result: FAIL
 - path: /sqli-04/BenchmarkTest01819
   vulnerable: false
   reported: false
@@ -2373,9 +2383,9 @@ details:
   result: Pass
 - path: /sqli-05/BenchmarkTest02366
   vulnerable: false
-  reported: false
+  reported: true
   rule: 40018
-  result: Pass
+  result: FAIL
 - path: /sqli-05/BenchmarkTest02367
   vulnerable: false
   reported: false
@@ -2753,15 +2763,15 @@ details:
   result: Pass
 - path: /sqli-06/BenchmarkTest02739
   vulnerable: false
-  reported: true
+  reported: false
   rule: 40018
-  result: FAIL
+  result: Pass
 - path: /sqli-06/BenchmarkTest02740
   vulnerable: false
   reported: false
   rule: 40018
   result: Pass
-tests: 552
-passes: 436
+tests: 554
+passes: 438
 fails: 116
 score: 79%
